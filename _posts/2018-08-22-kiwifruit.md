@@ -1,5 +1,4 @@
 ---
-layout: post
 author: raghotham
 ---
 Kiwifruit (often abbreviated as kiwi), or Chinese gooseberry is the edible
