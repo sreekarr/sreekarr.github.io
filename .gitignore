@@ -3,5 +3,6 @@ _site
 .jekyll-metadata
 .DS_store
 .ruby-version
+.stack-work
 Gemfile.lock
 
