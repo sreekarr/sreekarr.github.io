@@ -1,8 +1,2 @@
-.sass-cache
-.jekyll-metadata
-.DS_store
-.ruby-version
+site
 .stack-work
-Gemfile.lock
-site-test
-

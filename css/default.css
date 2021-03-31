@@ -1,15 +1,22 @@
 html {
-  font-size: 77.5%;
+  font-size: 80%;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;1,100;1,300;1,400;1,500&display=swap');
+
 body {
-  font-family: "Alegreya Sans", sans-serif;
   font-size: 1.6rem;
+  font-family: 'Alegreya Sans', sans-serif;
   color: #000;
+  font-weight: 300;
+}
+
+a {
+  text-decoration: none;
 }
 
 header {
-  border-bottom: 0.1rem solid #000;
+  border-bottom: 0.2rem solid #000;
 }
 
 nav {
@@ -17,9 +24,8 @@ nav {
 }
 
 nav a {
-  font-size: 1.5rem;
-  font-weight: semibold;
-  font-family: "Alegreya Sans", sans-serif;
+  font-size: 1.6rem;
+  font-weight: none;
   color: black;
   text-decoration: none;
   text-transform: none;
@@ -27,18 +33,20 @@ nav a {
 
 footer {
   margin-top: 3rem;
-  padding: 1rem 0;
-  border-top: 0.1rem solid #000;
+  padding: 1.2rem 0;
+  border-top: 0.2rem solid #000;
   font-size: 1.2rem;
   color: #555;
 }
 
 h1 {
-  font-size: 1.75rem;
+  font-size: 1.8rem;
+  font-weight: 500;
 }
 
 h2 {
-  font-size: 2rem;
+  font-size: 1.5rem;
+  font-weight: 400;
 }
 
 article .header {
@@ -48,7 +56,7 @@ article .header {
 }
 
 .logo a {
-  font-weight: bold;
+  font-weight: 500;
   color: #000;
   text-decoration: none;
 }
