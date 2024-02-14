@@ -1,0 +1,8 @@
+---
+title: An initial blog post
+author: Sreekar
+---
+
+My website template has the the provision to post notes on the website. The archive of posts is no longer linked to in the navigation bar, but I suppose interested and snoopy parties can find it from the inspector.
+
+This is a test post, so _Hello, world!_, I suppose. 
