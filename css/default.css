@@ -2,13 +2,17 @@ html {
   font-size: 75%;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Segoe+UI');
+@font-face {
+  font-family: Fira Sans;
+  src:         url('https://fonts.googleapis.com/css2?family=Fira+Sans');
+  font-weight: 300;
+}
 
 body {
-  font-size: 14pt;
-  font-family: 'Segoe UI', sans-serif;
-  color: #000;
-  font-weight: 300;
+  font-size:    14pt;
+  font-family:  'Segoe UI', Fira Sans;
+  color:        #000;
+  font-weight:  300;
 }
 
 a {
