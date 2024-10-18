@@ -13,6 +13,6 @@ forthcoming, _CLS 59 Proceedings_
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 forthcoming, _CLS 59 Proceedings_
 
-* Morphosyntax values itself [[[pdf](https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/article/view/226)]]{style="float:right"}\
+* [Morphosyntax values itself](https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/article/view/226) [[[pdf](https://sreekarr.github.io/ccr-fasal.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 2022, _FASAL 11 Proceedings_
