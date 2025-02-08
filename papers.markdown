@@ -6,13 +6,13 @@ title: Papers
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 Accepted at _Natural Language & Linguistic Theory_
 
-* Lessons from the wax museum [[[pdf](https://sreekarr.github.io/cls-wax.pdf)]]{style="float:right"}\
-forthcoming, _CLS 59 Proceedings_
+* Lessons from the wax museum [[[pdf](https://sreekarr.github.io/cls59-wax.pdf)]]{style="float:right"}\
+2024, _CLS 59 Proceedings_
 
-* The locality of cross-clausal A-operations: A view from Telugu [[[pdf](https://sreekarr.github.io/cls-hyper.pdf)]]{style="float:right"}\
+* The locality of cross-clausal A-operations: A view from Telugu [[[pdf](https://sreekarr.github.io/cls59-hyper.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
-forthcoming, _CLS 59 Proceedings_
+2024, _CLS 59 Proceedings_
 
-* Morphosyntax values itself [[[pdf](https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/article/view/226)]]{style="float:right"}\
+* [Morphosyntax values itself](https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/article/view/226) [[[pdf](https://sreekarr.github.io/ccr-fasal.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 2022, _FASAL 11 Proceedings_
