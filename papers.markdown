@@ -2,9 +2,9 @@
 title: Papers
 ---
 
-* On case-copying reflexives [[[pdf](https://sreekarr.github.io/ccr.pdf)]]{style="float:right"}\
+* On case-copying reflexives [[[pdf](https://sreekarr.github.io/messick-raghotham-2025-ccr.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
-Accepted at _Natural Language & Linguistic Theory_
+2025. _Natural Language & Linguistic Theory_
 
 * Lessons from the wax museum [[[pdf](https://sreekarr.github.io/cls59-wax.pdf)]]{style="float:right"}\
 2024, _CLS 59 Proceedings_
