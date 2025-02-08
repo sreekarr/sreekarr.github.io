@@ -4,7 +4,7 @@ title: Papers
 
 * On case-copying reflexives [[[pdf](https://sreekarr.github.io/messick-raghotham-2025-ccr.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
-2025. _Natural Language & Linguistic Theory_
+2025, _Natural Language & Linguistic Theory_
 
 * Loose nominals [[[pdf](https://platform.openjournals.nl/PAC/article/view/21854/23533)]]{style="float:right"}\
 2024, _Amsterdam Colloquium 24 Proceedings_
