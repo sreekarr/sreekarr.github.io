@@ -6,6 +6,9 @@ title: Papers
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 2025. _Natural Language & Linguistic Theory_
 
+* Loose nominals [[[pdf](https://platform.openjournals.nl/PAC/article/view/21854/23533)]]{style="float:right"}\
+2024, _Amsterdam Colloquium 24 Proceedings_
+
 * Lessons from the wax museum [[[pdf](https://sreekarr.github.io/cls59-wax.pdf)]]{style="float:right"}\
 2024, _CLS 59 Proceedings_
 
