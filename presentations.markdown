@@ -2,6 +2,11 @@
 title: Presentations
 ---
 
+* Indexiphors and Movement [[[slides](https://sreekarr.github.io/cls-indexiphors.pdf)]]{style="float:right"}\
+
+  * CLS 61, May 2025
+  * FASAL 15, April 2025
+
 * Lessons from the Wax Museum [[[slides](https://sreekarr.github.io/spe-slides.pdf)]]{style="float:right"}\
 
   * SPE 12 and OASIS 3, University of Côte d&#39;Azur, October 2023
