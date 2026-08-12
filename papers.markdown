@@ -2,6 +2,9 @@
 title: Papers
 ---
 
+* Verbal reflexivity [[[pdf](https://sreekarr.github.io/vr.pdf)]]{style="float:right"}\
+  2026, under review
+  
 * On case-copying reflexives [[[pdf](https://sreekarr.github.io/messick-raghotham-2025-ccr.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 2025, _Natural Language & Linguistic Theory_
@@ -19,3 +22,4 @@ with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 * [Morphosyntax values itself](https://ojs.ub.uni-konstanz.de/jsal/index.php/fasal/article/view/226) [[[pdf](https://sreekarr.github.io/ccr-fasal.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
 2022, _FASAL 11 Proceedings_
+
