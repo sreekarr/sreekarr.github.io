@@ -3,7 +3,7 @@ title: Papers
 ---
 
 * Verbal reflexivity [[[pdf](https://sreekarr.github.io/vr.pdf)]]{style="float:right"}\
-  2026, under review
+  2026, in revisions
   
 * On case-copying reflexives [[[pdf](https://sreekarr.github.io/messick-raghotham-2025-ccr.pdf)]]{style="float:right"}\
 with [Troy Messick](https://sites.rutgers.edu/troy-messick/)\
